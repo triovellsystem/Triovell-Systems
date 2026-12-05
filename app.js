@@ -25,7 +25,7 @@ function render(){const [k,t]=tabs[state.tab];$('#tool-kicker').textContent=k;$(
 route();
 
 // Set the verified official contract address here when supplied.
-const PROJECT_CA = '';
+const PROJECT_CA = '0x849ea5967110eae073386be39dda30beaf57c8df';
 const contractDialog = $('#contract-dialog');
 let contractTrigger = null;
 function closeContract(restore=false){
